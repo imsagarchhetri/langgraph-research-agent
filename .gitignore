@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments and secrets
+.venv/
+.env
+.streamlit/secrets.toml
+
+# Generated outputs
+reports/
+eval/results/
+
+# OS/editor noise
+.DS_Store
+.vscode/
