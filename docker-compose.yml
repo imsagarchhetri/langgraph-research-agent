@@ -1,0 +1,18 @@
+# Local production-like runtime for the Streamlit app.
+#
+# This compose file starts only the app because the external dependencies are
+# SaaS APIs or enterprise gateways. In a larger platform, this service would
+# sit behind an ingress, receive secrets from Key Vault/Vault/Kubernetes, and
+# send traces to LangSmith or OpenTelemetry collectors.
+
+services:
+  research-agent-ui:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    environment:
+      APP_ENV: docker
+    volumes:
+      - ./reports:/app/reports
