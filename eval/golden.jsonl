@@ -1,0 +1,2 @@
+{"topic":"What are the production trade-offs of agentic RAG systems?","audience":"AI platform engineers","expected_terms":["LangGraph","RAG","citation","evaluation"],"min_citation_coverage":0.2}
+{"topic":"How should teams evaluate long-running research agents?","audience":"LLMOps leads","expected_terms":["evaluation","latency","cost","faithfulness"],"min_citation_coverage":0.2}
