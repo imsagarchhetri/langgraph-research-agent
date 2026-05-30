@@ -1,0 +1,17 @@
+# Streamlit UI configuration.
+#
+# Keep Streamlit chrome minimal so the research workflow is the main surface.
+# Secrets should live in `.streamlit/secrets.toml` locally or in the deployment
+# platform's secret manager in production.
+
+[theme]
+base = "light"
+primaryColor = "#2563eb"
+backgroundColor = "#f8fafc"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#0f172a"
+font = "sans serif"
+
+[server]
+headless = true
+enableXsrfProtection = true
